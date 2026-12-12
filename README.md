@@ -6,7 +6,7 @@
 
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@Magisk__God-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Magisk_God)
 [![Buy Key](https://img.shields.io/badge/Buy_Key-@MrJasonGod-7C3AED?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MrJasonGod)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Magisk_God)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@magiskgod)
 
 </div>
 
