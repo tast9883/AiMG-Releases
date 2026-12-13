@@ -19,7 +19,7 @@
 
 AiMG automatically detects your device setup and routes touches through the fastest available method — **no separate APK needed**:
 
-| Feature | 🔓 Rooted Device (`Magisk` / `KernelSU` / `APatch`) | 📱 Non-Rooted Device (`Android 7 – 16`) |
+| Feature | 🔓 Rooted Device (`Magisk` / `KernelSU` / `APatch`) | 📱 Non-Rooted Device (`Android 7 – 17+`) |
 | :--- | :--- | :--- |
 | **Visual AI Recognition Speed** | 100% Native C++ Speed | 100% Native C++ Speed |
 | **Touch Execution Method** | Hardware-Level Root Touch | Android Accessibility Gesture Service |
